@@ -1,0 +1,124 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    /* font-family: "Outfit", sans-serif; */
+
+}
+body {
+    background-color:hsl(30,54%,90%);
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    padding:40px 20px;
+    font-family:"Outfit", sans-serif;
+   
+
+}
+
+.card {
+    background-color:hsl(0,0%,100%);
+    width:600px;
+    padding:30px;
+    border-radius:10px;
+   
+}
+
+figure img {
+    width:100%;
+    height:auto;
+    border-radius:10px;
+}
+h2,h3 {
+    font-family:"Young Serif", serif;
+}
+.card h2 {
+    font-size:32px;
+    margin:20px 0;
+    color:hsl(24, 5%, 18%);
+    font-weight:700;
+}
+.card p {
+    font-size:16px;
+    color:hsl(30,10%, 34%);
+    font-weight:400;
+    /* line-height:1.6; */
+}
+section {
+   margin:20px 30px;
+
+}
+
+section h3 {
+    font-size:24px;
+    color:hsl(14, 45%, 36%);
+    font-weight:700;
+    margin-bottom:10px;
+}
+section.time {
+    background-color:hsl(330, 100%, 98%);
+    border-radius:8px;
+    padding:25px;
+    margin-bottom:20px;
+   
+}
+section.time h3 {
+    color:hsl(332, 51%, 32%);
+}
+.line {
+border:none;
+background-color:hsl(30,18%, 87%);
+height:1px;
+margin:20px 0;
+
+}
+ul li, ol li {
+    color:hsl(30, 10%, 34%);
+    font-size:16px;
+    font-weight:400;
+    line-height:1.6;
+}
+ul li, ol li{
+    padding-left:20px;
+}
+ul li::marker,
+ol li::marker {
+    color:hsl(14,45%,36%);
+    font-size:16px;
+    font-weight:700;
+}
+.nutrition-info {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    row-gap:10px;
+    align-items:center;
+    padding:0;
+    margin:0;
+   
+   
+}
+.nutrition-info dt,
+.nutrition-info dd {
+    padding:10px 0;
+    margin:0;
+    font-size:14px;
+    color:hsl(30,10%, 34%);
+    font-weight:400;
+    border-bottom:1px solid hsl(30,18%, 87%);
+}
+
+.nutrition-info dd {
+    font-size:16px;
+    font-weight:700;
+    color:hsl(14, 45%, 36%);
+}
+.nutrition-info dt:last-of-type,
+.nutrition-info dd:last-of-type {
+    border-bottom:none;
+}
+
+
+
+.attribution {
+    display:none;
+}
